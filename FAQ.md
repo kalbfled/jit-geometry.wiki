@@ -6,7 +6,7 @@ No.  I am a professional software engineer, but I have not worked in the game in
 
 The basic service I hope to offer is to precompute which 3D faces in a scene are visible from an arbitrary volume or surface.  (Or point, but that is trivial.)
 
-## How does this compare to [Google Stadia](https://www.youtube.com/watch?v=k-BbW6zAjL0)?
+## How does this compare to Google [Stadia](https://www.youtube.com/watch?v=k-BbW6zAjL0)?
 
 When you play a 3D game installed on your computer, a game engine renders the video frames and displays them on your screen.  My understanding of Stadia is that it is the gaming incarnation of [software-as-a-service](https://en.wikipedia.org/wiki/Software_as_a_service).  Google does the game engine processing on their servers, and they stream the video to you.
 
@@ -26,8 +26,12 @@ Spatial hierarchies work on objects.  Visibility precomputation works on polygon
 
 ## Does this only work with glTF?
 
-No.  My patent pending process works with any common 3D format: obj, stl, etc.  I can input one format and output another.
+No.  My patent pending process, as I implemented it, works with many common 3D formats: obj, stl, etc.  I can input one format and output another.
 
 ## Minecraft loads scene data when I need it.  How is visibility precomputation different?
 
-My understanding is that Minecraft is culling objects, not polygons.  The overdraw problem remains.  Mojang, call me. :)
+My understanding is that Minecraft is culling objects, not polygons, in a manner greatly simplified by limiting the world to blocks.  The overdraw problem remains.  Mojang, call me. :)
+
+## When I play World of Warcraft (WoW), updates to the world download in the background.  How is visibility precomputation different?
+
+My understanding is that WoW changes don't take effect until the next time you log in again.  It's not a "hot swap," but it could be with an on demand approach wherein new content replaces cached content.  Blizzard, call me. :)
