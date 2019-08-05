@@ -24,11 +24,11 @@ My understanding is that Minecraft is culling objects, not polygons, in a manner
 
 ## When I play World of Warcraft (WoW), updates to the world download in the background.  How is visibility precomputation different?
 
-My understanding is that WoW changes don't take effect until the next time you log in again.  It's not a "hot swap," but it could be with an on demand approach wherein new content replaces cached content.  Blizzard, call me. :)
+My understanding is that WoW changes are patches to previously downloaded data.  You get scene changes even if you never visit the effected areas.  The changes are not "on demand" in the manner I'm promoting.  Blizzard, call me. :)
 
 ## Are you a game developer?
 
-No.  I am a professional software engineer, but I have not worked in the game industry.  I want to work with game developers to see if my method for precomputing visibility can be useful for commercial games.
+No.  I am a professional software engineer, but I do not work in the game industry.  I want to work with game developers to see if my method for precomputing visibility can be useful for commercial games.
 
 The basic service I hope to offer is to precompute which 3D faces in a scene are visible from an arbitrary volume or surface.  (Or point, but that is trivial.)
 
