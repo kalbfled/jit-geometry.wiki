@@ -10,4 +10,4 @@ If visibility precomputation reduces overdraw, it would be useful even when on-d
 
 Most mesh data structures support associating arbitrary data with vertices, edges, and faces.  Create view cell volumes or surfaces in the test scene, and compute the visible faces.  In the mesh data structure, for each face, store the indices of view cells from which the face is visible.  During rendering, the engine checks if a face is visible from the view cell in which the camera resides.  If not, no additional consideration is needed for that face.
 
-Benchmark the frame rate and resource consumpiton for this process versus the same scene with no visibility precomputation.
+Benchmark the frame rate and resource consumption for this process versus the same scene with no visibility precomputation.
